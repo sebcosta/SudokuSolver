@@ -1,0 +1,47 @@
+## --- Visual Studio & Build Outputs ---
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+build/
+out/
+
+## --- User-specific & IDE Files ---
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+
+## --- Visual Studio Directory & Cache ---
+.vs/
+.vscode/
+*.cache
+*.sqlite
+*.VC.db
+*.VC.opendb
+
+## --- NuGet Packages ---
+*.nupkg
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+
+## --- ReSharper & JetBrains Tools ---
+_ReSharper*/
+*.ReSharper
+*.DotSettings.user
+
+## --- Test Results ---
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+## --- ClickOnce Deployments ---
+publish/
+*.publishproj
+
+## --- Windows Operating System ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
